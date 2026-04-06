@@ -211,21 +211,6 @@ Smart embedded device for two-wheelers. MPU-6050 detects collisions → GPS pins
 
 ---
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=F78166&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8"/>
-
-<br/>
-
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&stroke=58A6FF&ring=F78166&fire=F78166&currStreakLabel=58A6FF)
-
-</div>
-
----
-
 ## 🏆 Recognition
 
 ```
@@ -235,8 +220,6 @@ Smart embedded device for two-wheelers. MPU-6050 detects collisions → GPS pins
 📜  NVIDIA / Coursera  ·  AI Infrastructure and Operations Fundamentals
 📜  Stanford / Coursera  ·  Supervised ML: Regression & Classification
 📜  Stanford / Coursera  ·  Advanced Learning Algorithms (Neural Networks & Trees)
-📜  Forage  ·  AWS Solutions Architecture Job Simulation
-📜  NPTEL  ·  Fundamentals of Operating Systems
 ```
 
 ---
