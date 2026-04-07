@@ -32,7 +32,7 @@ harsh = {
     "currently"  : "Final Year B.E. Computer Engineering @ LDRP-ITR, KSV University",
     "researching": ["Federated Learning for Robotics", "LLM Hallucination Prediction"],
     "building"   : "Things that think, perceive, and adapt",
-    "papers"     : "2x under IEEE review",
+
     "motto"      : "If it doesn't ship, it doesn't exist.",
 }
 ```
